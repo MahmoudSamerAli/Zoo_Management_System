@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="128" height="128">
+  <!-- Main pad: RoundRectangle at (30,45) size 40x35 with rx=20, ry=20 -->
+  <rect x="30" y="45" width="40" height="35" rx="20" ry="20" fill="#FFB347" />
+  
+  <!-- Toe 1: ellipse at (15,20) size 20x20 -->
+  <ellipse cx="20" cy="20" rx="10" ry="10" fill="#FFB347" />
+  
+  <!-- Toe 2: ellipse at (40,10) size 20x20 -->
+  <ellipse cx="50" cy="10" rx="10" ry="10" fill="#FFB347" />
+  
+  <!-- Toe 3: ellipse at (65,20) size 20x20 -->
+  <ellipse cx="80" cy="20" rx="10" ry="10" fill="#FFB347" />
+</svg>
